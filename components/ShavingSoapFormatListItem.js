@@ -6,7 +6,9 @@ const ShavingSoapFormatListItem = (props) => {
   return (
     <li className={styles["list-item"]} onClick={props.showSpinner}>
       <Link href={props.url}>
-        <Image src={props.image} width={300} />
+        <a>
+          <Image src={props.image} width={300} alt="soap format category" />
+        </a>
       </Link>
       <div className={styles["list-item-caption"]}>
         <Link href={props.url}>{`Shaving Soap ${props.type}`}</Link>

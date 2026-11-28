@@ -14,7 +14,10 @@ const NavBar = (props) => {
         </li>
         <li className={styles["list-item"]}>
           <Link href="/bath_soaps" className={styles.link}>
-            Bath Soaps
+            <a className={styles["badge-container"]}>
+              Bath Soaps
+              <span className={styles.badge}>New</span>
+            </a>
           </Link>
         </li>
         <li className={styles["list-item"]}>
