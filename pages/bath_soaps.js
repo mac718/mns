@@ -20,9 +20,11 @@ export default function BathSoaps(props) {
         </MainImage>
         <p className={styles.ingredients}>
           <span className={styles["bold-underline"]}>Ingredients</span>:
-          Distilled water saponified tallow (beef), coconut oil, safflower oil,
+          {/* Distilled water saponified tallow (beef), coconut oil, safflower oil,
           and kokum butter; fragrance and/or essential oils, vitamin E,
-          colorant.
+          colorant. */}
+          Distilled water; saponified tallow (beef), castor oil, coconut oil,
+          avocado oil, and she butter; vegetable glycerin, vitamin E, colorant.
         </p>
         <Notifications />
 
